@@ -17,6 +17,7 @@ This repository is a **handbook** of focused guides and articles about Git and G
 | Guide | Description |
 |-------|-------------|
 | [**Push local project to GitHub (develop branch)**](git-initialization-guide.md) | Create a new GitHub repo and push an existing local project to a remote `develop` branch—step by step. |
+| [**Create a new branch and push to GitHub**](create-branch-and-push-to-github.md) | Create a branch locally, commit changes, and push to GitHub—with best practices and troubleshooting. |
 
 <!-- Add more guides here as you create them -->
 
@@ -33,8 +34,9 @@ This repository is a **handbook** of focused guides and articles about Git and G
 
 ```
 git-handbook/
-├── README.md                    # This file — repo overview and navigation
-├── git-initialization-guide.md  # Guide: push local project to GitHub (develop)
+├── README.md                           # This file — repo overview and navigation
+├── git-initialization-guide.md         # Guide: push local project to GitHub (develop)
+├── create-branch-and-push-to-github.md # Guide: create branch locally and push to GitHub
 └── .gitignore
 ```
 

@@ -1,16 +1,9 @@
-# OS
-.DS_Store
-Thumbs.db
+# By default deny all files
+*
 
-# Editor / IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
+# Allow only .md files (root and any subdirectory)
+!*.md
+!**/*.md
 
-# Logs and temp
-*.log
-tmp/
-temp/
-.cache/
+# Keep this file tracked
+!.gitignore
